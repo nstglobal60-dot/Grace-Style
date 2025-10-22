@@ -1,0 +1,314 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+.head1{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 20px;
+  padding: 6px;
+  padding-bottom: 45px;
+  background-color: rgb(54, 54, 65);
+  color: wheat;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.nstsmart{
+  align-items: center;
+  text-align: center;
+}
+.services-div{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.nsts{
+  color: yellow;
+}
+.E-COMMERCE{
+  font-style: italic;
+}
+.project, .communty, .about-us{
+  margin-left: 10px;
+}
+.dasboard{
+  padding: 5px;
+  border-radius: 12px;
+  border-color: gray;
+  background-color:rgb(54, 54, 65) ;
+  color: wheat;
+  border-width: 1;
+  border-style: solid;
+}
+.cartss{
+  width: 20px;
+  border-radius: 10px;
+}
+.imageb{
+  width: 20px;
+  border-radius: 10px;
+}
+.home-div{
+  display: flex;
+  flex-direction: row;
+  font-family: Arial, Helvetica, sans-serif;
+  position: absolute;top: 80px;
+  justify-content: space-around;
+  color: wheat;
+}
+.all-home-div{
+  margin-left: 90px;
+}
+.home1, .web-to, .development, .communty2, .tutories, .case2{
+  margin-left: 12px;;
+}
+.home2{
+  display: flex;
+  flex-direction: row;
+  background-color: aqua;
+  padding: 8px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+  .home2 {
+    background-color: lightgreen;
+  }
+}
+.home3{
+  margin-left: 15px;
+}
+.communty3{
+  margin-left: 20px;
+}
+.Improvea{
+  background-color: black;
+  padding-bottom: 20px;
+}
+.Improve{
+  width: 270px;
+  color: wheat;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-top: 25px;
+  line-height: 25px;
+  margin-left: 90px;
+}
+@media (max-width: 600px) {
+   .Improvea{
+    width: 1100px;
+    background-color: blue;
+  }
+}
+.lorem{
+  width: 350px;
+  color: wheat;
+  margin-left: 90px;
+  margin-top: 20px;
+}
+.topic{
+  color: wheat;
+  margin-left: 90px;
+  margin-top: 40px;
+}
+.facebook-image{
+  width: 50px;
+}
+.facebook1{
+  width: 40px;
+  border-radius: 20px;
+}
+.face-graduate{
+  width: 46px;
+  height: 40px;
+  border-radius: 20px;
+  margin-left: 10px;
+}
+.facehouse{
+  width: 40px;
+  height: 40px;
+  border-radius: 15px;
+  margin-left: 10px;
+}
+.facebook{
+  display: flex;
+  flex-direction: row;
+  margin-top: 50px;
+  margin-left: 90px;
+}
+.august{
+  color: wheat;
+  margin-left: 30px;
+  margin-top: 10px;
+}
+.some{
+  color: rgba(0, 0, 0, 0.925);
+  font-family: Arial, Helvetica, sans-serif;
+  margin-left: 80px;
+}
+.span-paragraphy{
+  width: 500px;
+  margin-left: 80px;
+  padding-top: 28px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.lorem-span{
+  text-decoration: underline;
+}
+.lynx{
+  width: 500px;
+  margin-left: 80px;
+  padding-top: 28px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.double-para{
+  width: 500px;
+  margin-left: 80px;
+  padding-top: 28px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.middle-div{
+  color: red;
+  text-decoration: underline;
+}
+.Search-div{
+  display: flex;
+  flex-direction: column;
+  width: 340px;
+  background-color: rgb(248, 242, 242);
+  border-width: 3px;
+  border-style: solid;
+  padding: 5px;
+  position: absolute; left: 700px; bottom: -140px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.search-case{
+  width: 325px;
+  padding: 5px;
+  border-radius: 7px;
+  border: none;
+  margin-bottom: 5px;
+}
+.start-new{
+  width: 325px;
+  background-color: rgb(204, 135, 7);
+  color: wheat;
+  padding: 5px;
+  border: none;
+  border-radius: 7px;
+}
+.table1{
+  color: rgb(204, 136, 9);
+}
+.what-were, .how-we, .some-words{
+  padding-top: 8px;
+}
+.some-words{
+  padding-bottom: 10px;
+}
+.what-were-their{
+  width: 500px;
+  margin-left: 80px;
+  padding-top: 28px;
+}
+.their-problems{
+  padding-bottom: 30px;
+}
+.strong-lor{
+  padding-bottom: 15px;
+}
+.str{
+  color: green;
+}
+.dolo-para{
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+.all-body-image{
+  display: flex;
+  flex-direction: row;
+}
+.bridge, .car, .phone{
+  width: 400px;
+  padding-left: 20px;
+  border-radius: 10px;
+  padding-top: 25px;
+}
+.ship{
+  width: 370px;
+  position: absolute;
+  top: 760px;
+  left: 700px;
+}
+.customer-problems{
+  margin-left: 80px;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-top: 30px;
+  padding-bottom: 20px;
+}
+.we-handle-div{
+  width: 400px;
+  margin-left: 80px;
+}
+.we-handle, .we-address, .Click-on, .click-on-the{
+  padding-bottom: 20px;
+}
+.last-div{
+  background-color: blueviolet;
+  margin-top: 40px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.left{
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 7px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.strong-section{
+  color: orangered;
+}
+.nst{
+  border: none;
+  padding: 5px;
+}
+.with-pro{
+  width: 300px;
+  padding-bottom: 15px;
+  padding-top: 15px;
+}
+.site-link{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: wheat;
+  line-height: 25px;
+}
+.website-design{
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+  justify-content: center;
+  color: wheat;
+  line-height: 25px;
+}
+.copywrite{
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  font-style: italic;
+  align-items: center;
+  position: absolute; bottom: -2000px; left: 590px;
+  color: rgb(241, 86, 30);
+  margin-bottom: -15px;
+}
+.center-image{
+  width: 400px;
+  position: absolute;top: 164px;
+  margin-left: 700px;
+  border-radius: 150pc;
+}
+
